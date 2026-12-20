@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F450 indoor drone | Vijay Murugesan</title>
+<meta name="description" content="A simulated F450 drone that flies without GPS, maps a room and stops before walls.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><nav class="wrap">
+  <a class="name" href="index.html">Vijay Murugesan</a>
+  <a href="index.html#updates">Updates</a>
+  <a href="index.html#projects">Projects</a>
+  <a href="index.html#work">Work</a>
+  <a href="index.html#education">Education</a>
+  <a href="index.html#contact">Contact</a>
+</nav></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>F450 indoor drone</h1>
+      <p>A four-arm drone that flies without GPS, maps the room and stops before it hits a wall. Everything here runs in a simulator. The real drone comes next.</p>
+      <div class="buttons"><a class="button main" href="https://github.com/vijayvinod15-byte/slam-quad">See the files on GitHub</a></div>
+    </div>
+    <img src="images/drone-close-up.png" width="581" height="385" alt="The simulated drone, with a red frame, four propellers and a black lidar on top">
+  </div>
+
+  <section class="step">
+    <div>
+      <h2>It takes off and lands</h2>
+      <p>I drew the frame and propellers in Onshape, then added weight, motors and sensors. ArduPilot flies it, the same software that can run on a real drone.</p>
+    </div>
+    <video controls muted playsinline preload="none" poster="images/01-takeoff-and-landing.jpg" width="768" height="832" src="videos/01-takeoff-and-landing.mp4"></video>
+  </section>
+
+  <section class="step">
+    <div>
+      <h2>It maps the room</h2>
+      <p>GPS doesn't work well indoors. This drone watches the floor with a small camera to know how it moves, and a lidar measures the distance to the walls. SLAM Toolbox turns those distances into a map.</p>
+    </div>
+    <figure>
+      <video controls muted playsinline preload="none" poster="images/02-making-the-map.jpg" width="1280" height="948" src="videos/02-making-the-map.mp4"></video>
+      <figcaption>Shown 5 times faster than real time.</figcaption>
+    </figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h2>It stops before walls</h2>
+      <p>When I fly it with the keyboard, the lidar stops it about 30 cm before it hits something.</p>
+    </div>
+    <video controls muted playsinline preload="none" poster="images/03-stopping-at-a-wall.jpg" width="1280" height="826" src="videos/03-stopping-at-a-wall.mp4"></video>
+  </section>
+
+  <section>
+    <h2>The problem that taught me the most</h2>
+    <p>In one test, the drone thought it was standing still while it drifted into a wall. The simulated floor sensor was using real map data for its height instead of the floor of the room. One setting fixed it. In a 40-second hover, the error went from 3.3 m to 13 cm.</p>
+  </section>
+</main>
+<footer><div class="wrap">Vijay Murugesan</div></footer>
+</body>
+</html>

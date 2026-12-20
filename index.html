@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vijay Murugesan</title>
+<meta name="description" content="Projects, work and education of Vijay Murugesan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><nav class="wrap">
+  <a class="name" href="index.html">Vijay Murugesan</a>
+  <a href="#updates">Updates</a>
+  <a href="#projects">Projects</a>
+  <a href="#work">Work</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav></header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1>Vijay Murugesan</h1>
+    <p>I'm a mechatronics engineer and Master's student in Germany. I design parts, program the electronics and write the robotics software that makes them move.</p>
+    <p class="open">I'm open to <strong>Werkstudent</strong> and <strong>Master's thesis</strong> positions in drones, robotics, sensor fusion and embedded systems.</p>
+  </div>
+
+  <!-- UPDATES: newest first. Copy one <li> ... </li> block, paste it at the top and change it. -->
+  <section id="updates">
+    <h2>Updates</h2>
+    <ul class="list">
+      <li><time>Dec 2026</time><div>
+        <h3>My simulated drone mapped a room without GPS</h3>
+        <p>It also stops before it hits a wall. <a href="f450-drone.html">See the project</a></p>
+      </div></li>
+      <li><time>Dec 2026</time><div>
+        <h3>Moving my bike project to C++</h3>
+        <p>The Python version is finished. I'm writing the C++ version step by step, so it can run on a Raspberry Pi. <a href="https://github.com/vijayvinod15-byte/bike-imu-prep">See it on GitHub</a></p>
+      </div></li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS: newest first. Copy one <article> ... </article> block and change it.
+       For a project without a picture, copy a <li> ... </li> block in the list below. -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="images/test-room.png" width="1501" height="1083" alt="The simulated drone in a room with a blue box and a green pillar">
+        <h3><a href="f450-drone.html">F450 indoor drone</a></h3>
+        <p>A four-arm drone that flies without GPS, maps the room with a lidar and stops before walls. It works in the simulator, and the real one is next.</p>
+        <p class="tools">ROS 2, ArduPilot, Gazebo</p>
+      </article>
+      <article class="card">
+        <img class="plot" src="images/bike-ride-overview.png" width="1560" height="546" alt="Graph of mountain bike fork travel over a simulated ride, with the estimate close to the true value">
+        <h3><a href="https://github.com/vijayvinod15-byte/bike-imu-prep">Bike motion analysis</a></h3>
+        <p>Two small motion sensors measure how far a mountain bike's fork moves and when the bike is in the air. Tested on simulated rides.</p>
+        <p class="tools">Python, C++</p>
+      </article>
+    </div>
+    <ul class="list">
+      <li><time>Robot arm</time><div>
+        <h3>Robot arm with 7 joints</h3>
+        <p>Modelled and simulated in Gazebo. ROS 2, Python</p>
+      </div></li>
+      <li><time>Smart factory</time><div>
+        <h3>Digital twin and XR</h3>
+        <p>Connecting the digital copy of a factory to an XR interface.</p>
+      </div></li>
+      <li><time>Earthquakes</time><div>
+        <h3>Seismic signal classification</h3>
+        <p>Filtering seismic signals and sorting them into events. MATLAB, Simulink</p>
+      </div></li>
+      <li><time>CAD</time><div>
+        <h3>Making a part lighter</h3>
+        <p>Topology optimization, then a strength check with FEA. SolidWorks, Ansys</p>
+      </div></li>
+      <li><time>Electronics</time><div>
+        <h3>Sensor monitoring</h3>
+        <p>Microcontroller firmware that reads and monitors sensors. C, Arduino/AVR</p>
+      </div></li>
+    </ul>
+  </section>
+
+  <!-- WORK: newest first. Copy one <li> ... </li> block and change it. -->
+  <section id="work">
+    <h2>Work</h2>
+    <ul class="list">
+      <li><time>Batteries</time><div>
+        <h3>Embedded firmware for battery systems</h3>
+        <p>Firmware work in battery manufacturing.</p>
+      </div></li>
+      <li><time>Aerospace</time><div>
+        <h3>Hindustan Aeronautics Limited</h3>
+        <p>Transmission assembly.</p>
+      </div></li>
+    </ul>
+  </section>
+
+  <!-- EDUCATION: newest first. Copy one <li> ... </li> block and change it. -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="list">
+      <li><time>Now</time><div>
+        <h3>Master's in Mechatronics and Cyber-Physical Systems</h3>
+        <p>Deggendorf Institute of Technology, Germany</p>
+      </div></li>
+      <li><time>Before</time><div>
+        <h3>Mechanical engineering</h3>
+        <p>India</p>
+      </div></li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Robotics</dt><dd>ROS 2, Gazebo, URDF, ArduPilot</dd>
+      <dt>Sensors</dt><dd>Motion sensors (IMU), Kalman filters, lidar SLAM</dd>
+      <dt>Electronics</dt><dd>C, Arduino/AVR, Raspberry Pi, Pixhawk</dd>
+      <dt>Programming</dt><dd>Python and C++, with some Bash</dd>
+      <dt>Design</dt><dd>SolidWorks, Onshape, Ansys</dd>
+      <dt>Signals</dt><dd>MATLAB, Simulink, Google Colab</dd>
+      <dt>Tools</dt><dd>Linux, Git, Docker, VS Code</dd>
+      <dt>Learning now</dt><dd>How to use AI well in engineering, Docker, sensor fusion and German</dd>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>You can find me on <a href="https://github.com/vijayvinod15-byte">GitHub</a>. Outside engineering, I'm a powerlifter.</p>
+  </section>
+</main>
+<footer><div class="wrap">Vijay Murugesan</div></footer>
+</body>
+</html>
