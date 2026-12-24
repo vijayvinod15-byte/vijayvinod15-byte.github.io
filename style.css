@@ -67,3 +67,25 @@ footer { border-top: 1px solid var(--line); color: var(--soft); padding-block: 1
   dd { margin-bottom: .8rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Blog posts */
+.post { max-width: 46rem; padding-block: 3rem; }
+.post h1 { font-size: clamp(2rem, 5vw, 2.8rem); }
+.post h2 { margin-top: 2.8rem; }
+.post h3 { margin-top: 2rem; }
+.post p, .post li { max-width: none; }
+.post img { margin: 1.5rem 0; border: 1px solid var(--line); }
+.post ul, .post ol { padding-left: 1.3rem; }
+.post li { margin-top: .4rem; }
+.post .crumb { margin: 0 0 1rem; font-size: .95rem; }
+.post .date { color: var(--soft); margin: .6rem 0 2rem; }
+code { font-family: "Ubuntu Mono", ui-monospace, monospace; font-size: .95em; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: .05em .3em; }
+pre { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1rem; overflow-x: auto; line-height: 1.45; }
+pre code { border: 0; padding: 0; background: none; }
+.diary { padding-left: 1.3rem; }
+.diary li { margin-top: .5rem; }
+.post table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+.post th, .post td { text-align: left; padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.post th { font-weight: 700; }
+.post video { margin: 1.5rem 0; width: 100%; }
+.post em { color: var(--soft); }

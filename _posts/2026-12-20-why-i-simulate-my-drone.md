@@ -90,4 +90,4 @@ If you can see the shapes, your simulator works. ArduPilot and QGroundControl co
 
 ## Next: drawing the drone
 
-The simulator is ready, but the world is still empty. In the next post, I draw my F450 in Onshape, a free drawing program that runs in the browser.
+The simulator is ready, but the world is still empty. In the [next post](/2026/12/24/drawing-my-f450-in-onshape.html), I draw my F450 in Onshape, a free drawing program that runs in the browser.

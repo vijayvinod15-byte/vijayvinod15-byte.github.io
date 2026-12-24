@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | Vijay Murugesan</title>
+<meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="bar"><nav class="wrap">
+  <a class="name" href="/index.html">Vijay Murugesan</a>
+  <a href="/index.html#updates">Updates</a>
+  <a href="/index.html#projects">Projects</a>
+  <a href="/index.html#work">Work</a>
+  <a href="/index.html#education">Education</a>
+  <a href="/index.html#contact">Contact</a>
+</nav></header>
+
+<main class="wrap">
+  <article class="post">
+    <p class="crumb"><a href="/f450-drone.html">F450 indoor drone</a> · Build diary</p>
+    <h1>{{ page.title }}</h1>
+    <p class="date">{{ page.date | date: "%-d %B %Y" }}</p>
+    {{ content }}
+  </article>
+</main>
+<footer><div class="wrap">Vijay Murugesan</div></footer>
+</body>
+</html>
